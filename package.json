@@ -1,1 +1,1 @@
-{"dependencies":{"@netlify/blobs":"^11.1.12"},"description":"SnowMatch , holiday memory-match game with a global leaderboard (Netlify Unwrapped, Games theme)","name":"snowmatch","private":true,"type":"module","version":"1.0.0"}
+{"dependencies":{"@netlify/blobs":"^11.1.12"},"description":"SnowMatch, holiday memory-match game with a global leaderboard (Netlify Unwrapped, Games theme)","name":"snowmatch","private":true,"type":"module","version":"1.0.0"}

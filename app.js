@@ -1,4 +1,4 @@
-// SnowMatch front-end , plain JS memory-match game + leaderboard client.
+// SnowMatch front-end, plain JS memory-match game + leaderboard client.
 
 const EMOJIS = ["🎄", "🎁", "⛄", "🦌", "🔔", "⭐", "🍬", "🕯️"];
 const PAIRS = EMOJIS.length;
@@ -94,7 +94,7 @@ function onCardClick(idx, btn) {
     return;
   }
 
-  // Second card of the pair attempt , that counts as one move.
+  // Second card of the pair attempt, that counts as one move.
   moves++;
   const firstIdx = firstPick;
   const firstBtn = $("#board").children[firstIdx];
@@ -217,7 +217,7 @@ async function onScoreSubmit(ev) {
     submitted = true;
     msg.textContent = data.rank
       ? `🏆 You made the leaderboard at #${data.rank}!`
-      : "Score saved , just outside the top 10 this time. Play again!";
+      : "Score saved, just outside the top 10 this time. Play again!";
     await loadScores();
   } catch (e) {
     err.textContent = e.message;
